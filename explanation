@@ -1,0 +1,33 @@
+Agentic ai is a type of AI that can take up a task or goal from a user and then work toward completing it on its own, with minimal human guidance It plans,takes action,adapts to changes and seeks hekp only when necesssary.
+
+Key characteristics of Agentic AI:
+1. Autonomous: The AI system can operate without human intervention
+                Its proactive.
+                Autonomy can be conrolled:
+                     Permission scope: before performing an action, the agent must ask for permission from the user
+                     Human-in-the-loop: insert checkpoints where human approval is required
+                     Override controls: Allow users to stop,pause or change the agent's behavior at any time.
+                     Policies: The agent can be configured to follow specific rules or guidelines, for example, in a job-driven system, the interview should be scheduled on weekends
+2. Goal-oriented:  Being goal oriented means that AI system operates with a persistent obective in mind and continuously directs its actions to achieve that objective, rather than just responding to isolated prompts
+
+
+3. PLanning: It is the agent ability to break down a high-level goal into a structured sequence of actions or subgoals and decide the best path to achieve the desired outcome.
+
+
+4. Reasoning: It is the cognitive process through which an agentic ai system interprets information,draws conclusion and makes decisions.
+
+
+5. Adaptability: it is the agent's ability to modify its plans,strategies or actions in response to unexpected conditions all while staying aligned with the goal.
+
+
+
+6. context awareness
+
+
+
+Components of agentic AI:
+Brain (LLM): do planning,reasoning,decision making
+Orchestrator(like a project manager): performs planning
+Tools: tools required for performing planning
+Memory: keeps history of past actions
+Supervisor: 

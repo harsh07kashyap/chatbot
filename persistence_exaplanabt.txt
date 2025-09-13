@@ -1,0 +1,3 @@
+Persistence in langgraph refers to the ability to save and restore the state of a workflow over time.
+
+ Checkpointer in Persistence:  when graph executes, at each Checkpoint , langgraph stores current set of state in database
